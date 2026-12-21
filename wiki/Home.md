@@ -4,7 +4,7 @@ Wiki documentation repository for SigmaOS-theme-marketplace
 
 ## Overview
 
-`SigmaOS-theme-marketplace-Wiki` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-theme-marketplace-Wiki` — Wiki documentation repository for SigmaOS-theme-marketplace. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
